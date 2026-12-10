@@ -79,7 +79,7 @@ export const WEDDING_CONFIG = {
         startsAt: "2027-02-07T21:00:00+05:30",
         endsAt: "2027-02-07T23:30:00+05:30",
         venueNook: '"Maa Krupa", Bajipura (Kumbharwad), Tal. Valod, Dist. Tapi',
-        desc: "Vibrant evening of Garba and Dandiya Raas filled with joyous music and celebration. Hosts: Bansi, Salvi, Jivan & Jihan.",
+        desc: "Vibrant evening of Garba and Dandiya Raas filled with joyous music and celebration. Hosts: Bansi, Sanvi, Jivan & Jihan.",
         dressCode: "Chaniya Choli, Kediyu & Festive Attire",
       },
       {
